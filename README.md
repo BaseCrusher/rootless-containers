@@ -3,6 +3,12 @@
 A collection of Docker images I use myself. They are secure and rootless — each
 runs as an unprivileged user, not root.
 
+> [!WARNING]
+> These images have moved. Each one now lives in its own repository under
+> [M-S-Software-Engineering-AG](https://github.com/orgs/M-S-Software-Engineering-AG/repositories),
+> named `rootless-containers-<name>` — for example `coredns` is now
+> `rootless-containers-coredns`.
+
 ## Images
 
 - [coredns](coredns/) — CoreDNS with the acmednschallenge, traefik, and records
